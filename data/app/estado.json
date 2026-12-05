@@ -1,6 +1,6 @@
 {
   "version_actualizador": "1.0",
-  "inicio": "2026-12-05T00:37:39-03:00",
+  "inicio": "2026-12-05T05:19:40-03:00",
   "avisos": [],
   "predicciones": {
     "1": {
@@ -14,7 +14,7 @@
       "alerta_alta_incertidumbre": 0
     }
   },
-  "actualizado": "2026-12-05T00:41:35-03:00",
+  "actualizado": "2026-12-05T05:23:16-03:00",
   "ultimo_dato": "04/12/2026",
   "blue_ultimo_dato": 1660.0,
   "versiones": {
@@ -29,5 +29,5 @@
     "D_regimen_y_calendario",
     "E_mep_ccl"
   ],
-  "duracion_min": 3.9
+  "duracion_min": 3.6
 }
