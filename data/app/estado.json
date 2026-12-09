@@ -1,21 +1,21 @@
 {
   "version_actualizador": "1.0",
-  "inicio": "2026-12-08T08:12:00-03:00",
+  "inicio": "2026-12-09T03:42:05-03:00",
   "avisos": [],
   "predicciones": {
     "1": {
-      "fecha_predicha": "09/12/2026",
-      "blue_predicho": 1662.85,
+      "fecha_predicha": "10/12/2026",
+      "blue_predicho": 1662.36,
       "alerta_alta_incertidumbre": 0
     },
     "10": {
-      "fecha_predicha": "22/12/2026",
-      "blue_predicho": 1717.05,
+      "fecha_predicha": "23/12/2026",
+      "blue_predicho": 1716.98,
       "alerta_alta_incertidumbre": 0
     }
   },
-  "actualizado": "2026-12-08T08:14:58-03:00",
-  "ultimo_dato": "08/12/2026",
+  "actualizado": "2026-12-09T03:45:26-03:00",
+  "ultimo_dato": "09/12/2026",
   "blue_ultimo_dato": 1660.0,
   "versiones": {
     "construir_dataset": "3.4",
@@ -29,5 +29,5 @@
     "D_regimen_y_calendario",
     "E_mep_ccl"
   ],
-  "duracion_min": 3.0
+  "duracion_min": 3.3
 }
