@@ -1,21 +1,21 @@
 {
   "version_actualizador": "1.0",
-  "inicio": "2026-12-24T23:29:31-03:00",
+  "inicio": "2026-12-25T03:52:28-03:00",
   "avisos": [],
   "predicciones": {
     "1": {
-      "fecha_predicha": "25/12/2026",
-      "blue_predicho": 1706.46,
+      "fecha_predicha": "28/12/2026",
+      "blue_predicho": 1705.87,
       "alerta_alta_incertidumbre": 0
     },
     "10": {
-      "fecha_predicha": "07/01/2027",
-      "blue_predicho": 1724.26,
+      "fecha_predicha": "08/01/2027",
+      "blue_predicho": 1722.18,
       "alerta_alta_incertidumbre": 0
     }
   },
-  "actualizado": "2026-12-24T23:32:40-03:00",
-  "ultimo_dato": "24/12/2026",
+  "actualizado": "2026-12-25T03:55:43-03:00",
+  "ultimo_dato": "25/12/2026",
   "blue_ultimo_dato": 1705.0,
   "versiones": {
     "construir_dataset": "3.4",
